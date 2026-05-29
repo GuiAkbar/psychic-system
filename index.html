@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Braza Store — Camisas oficiais dos maiores times do Brasil. Queima de estoque exclusiva. Flamengo, Corinthians, Palmeiras, São Paulo, Santos, Vasco e Seleção Brasileira." />
+  <meta name="keywords" content="camisas futebol brasil, flamengo, corinthians, palmeiras, são paulo, santos, vasco, seleção brasileira, queima estoque" />
+  <meta name="author" content="Braza Store" />
+  <meta property="og:title" content="Braza Store — Vista a Paixão do Brasil" />
+  <meta property="og:description" content="Queima de estoque exclusiva. Apenas 7 camisas. Últimas unidades disponíveis." />
+  <meta property="og:type" content="website" />
+  <title>Braza Store — Vista a Paixão do Brasil</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,700&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">BRAZA</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <div class="loader-text">Carregando experiência...</div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="header" class="header">
+    <div class="header-inner">
+      <a href="#home" class="logo">
+        <span class="logo-braza">BRAZA</span><span class="logo-store">STORE</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#colecao" class="nav-link">Coleção</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Carrinho">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-inner">
+      <a href="#home" class="mobile-nav-link" data-close>Home</a>
+      <a href="#colecao" class="mobile-nav-link" data-close>Coleção</a>
+      <a href="#sobre" class="mobile-nav-link" data-close>Sobre</a>
+      <a href="#contato" class="mobile-nav-link" data-close>Contato</a>
+    </div>
+  </div>
+
+  <!-- URGENCY TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span>⚡ QUEIMA DE ESTOQUE — ÚLTIMAS UNIDADES</span>
+      <span>🏆 APENAS 7 CAMISAS DISPONÍVEIS</span>
+      <span>⚡ FRETE GRÁTIS ACIMA DE R$299</span>
+      <span>🇧🇷 BRASIL PENTACAMPEÃO MUNDIAL</span>
+      <span>⚡ ESTOQUE ESGOTANDO RÁPIDO</span>
+      <span>🔥 EDIÇÃO ESPECIAL LIMITADA</span>
+      <span>⚡ QUEIMA DE ESTOQUE — ÚLTIMAS UNIDADES</span>
+      <span>🏆 APENAS 7 CAMISAS DISPONÍVEIS</span>
+      <span>⚡ FRETE GRÁTIS ACIMA DE R$299</span>
+      <span>🇧🇷 BRASIL PENTACAMPEÃO MUNDIAL</span>
+      <span>⚡ ESTOQUE ESGOTANDO RÁPIDO</span>
+      <span>🔥 EDIÇÃO ESPECIAL LIMITADA</span>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="hero-bg">
+        <div class="hero-grid"></div>
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-orb hero-orb-3"></div>
+        <div class="hero-lines"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-badge reveal">
+          <span class="badge-dot"></span>
+          Queima Exclusiva · Últimas Unidades
+        </div>
+
+        <h1 class="hero-title reveal">
+          <span class="hero-title-small">Vista a</span>
+          <span class="hero-title-big">PAIXÃO</span>
+          <span class="hero-title-medium">do <em>Brasil</em></span>
+        </h1>
+
+        <p class="hero-sub reveal">
+          Apenas <strong>7 camisas</strong> disponíveis. Estoque limitado.<br />
+          Quando acabar, acabou.
+        </p>
+
+        <div class="hero-stars reveal">
+          ★★★★★
+          <span>+2.400 pedidos entregues</span>
+        </div>
+
+        <div class="hero-ctas reveal">
+          <a href="#colecao" class="btn-primary">
+            <span>Comprar Agora</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#colecao" class="btn-secondary">
+            <span>Ver Coleção</span>
+          </a>
+        </div>
+
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <span class="stat-num">7</span>
+            <span class="stat-label">Camisas Únicas</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">5x</span>
+            <span class="stat-label">Campeão Mundial</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Autenticidade</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card-stack">
+          <div class="hero-jersey-card card-back">
+            <div class="jersey-shimmer"></div>
+            <div class="jersey-icon">⚽</div>
+            <span>PALMEIRAS</span>
+          </div>
+          <div class="hero-jersey-card card-mid">
+            <div class="jersey-shimmer"></div>
+            <div class="jersey-icon">🔴⚫</div>
+            <span>FLAMENGO</span>
+          </div>
+          <div class="hero-jersey-card card-front">
+            <div class="jersey-shimmer"></div>
+            <div class="jersey-icon">🇧🇷</div>
+            <span>SELEÇÃO</span>
+            <div class="jersey-badge">PENTA</div>
+          </div>
+        </div>
+        <div class="hero-glow"></div>
+      </div>
+
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        <span>Rolar</span>
+      </div>
+    </section>
+
+    <!-- URGENCY BANNER -->
+    <section class="urgency-banner">
+      <div class="urgency-inner">
+        <div class="urgency-left">
+          <div class="urgency-fire">🔥</div>
+          <div class="urgency-text">
+            <span class="urgency-title">QUEIMA DE ESTOQUE</span>
+            <span class="urgency-sub">Edição Especial Brasileira · Apenas 7 Produtos</span>
+          </div>
+        </div>
+        <div class="urgency-countdown">
+          <span class="urgency-label">Promoção encerra em</span>
+          <div class="countdown">
+            <div class="count-unit">
+              <span id="hours">23</span>
+              <label>hrs</label>
+            </div>
+            <div class="count-sep">:</div>
+            <div class="count-unit">
+              <span id="minutes">59</span>
+              <label>min</label>
+            </div>
+            <div class="count-sep">:</div>
+            <div class="count-unit">
+              <span id="seconds">47</span>
+              <label>seg</label>
+            </div>
+          </div>
+        </div>
+        <div class="urgency-right">
+          <a href="#colecao" class="urgency-cta">Ver Ofertas</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section id="colecao" class="products-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">Estoque Limitado</div>
+          <h2 class="section-title">Os 7 Últimos<br /><em>Ícones</em></h2>
+          <p class="section-sub">Camisas que representam a alma do futebol brasileiro. Quando esgotar, não volta.</p>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+
+          <!-- Flamengo -->
+          <div class="product-card reveal" data-id="1" data-name="Camisa Flamengo" data-price="249.90">
+            <div class="product-badge">Últimas Unidades</div>
+            <div class="product-img-wrap">
+              <div class="product-img flamengo-img">
+                <div class="jersey-render">
+                  <div class="jersey-body rj-flamengo">
+                    <div class="jersey-stripes"></div>
+                    <div class="jersey-crest">FLA</div>
+                    <div class="jersey-number">10</div>
+                  </div>
+                </div>
+              </div>
+              <div class="product-overlay">
+                <button class="overlay-btn" onclick="addToCart(1,'Camisa Flamengo',249.90)">
+                  <i class="fas fa-shopping-bag"></i> Adicionar
+                </button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-club">Flamengo · Rubro-Negro</div>
+              <h3 class="product-name">Camisa Oficial Flamengo</h3>
+              <div class="product-bottom">
+                <div class="product-price">
+                  <span class="price-old">R$ 349,90</span>
+                  <span class="price-new">R$ 249,90</span>
+                </div>
+                <button class="buy-btn" onclick="addToCart(1,'Camisa Flamengo',249.90)">
+                  Comprar
+                </button>
+              </div>
+              <div class="stock-bar">
+                <div class="stock-fill" style="width:18%"></div>
+              </div>
+              <span class="stock-text">⚡ Só 3 restantes</span>
+            </div>
+          </div>
+
+          <!-- Corinthians -->
+          <div class="product-card reveal" data-id="2" data-name="Camisa Corinthians" data-price="239.90">
+            <div class="product-badge">Últimas Unidades</div>
+            <div class="product-img-wrap">
+              <div class="product-img">
+                <div class="jersey-render">
+                  <div class="jersey-body rj-corinthians">
+                    <div class="jersey-crest">SCR</div>
+                    <div class="jersey-number">7</div>
+                  </div>
+                </div>
+              </div>
+              <div class="product-overlay">
+                <button class="overlay-btn" onclick="addToCart(2,'Camisa Corinthians',239.90)">
+                  <i class="fas fa-shopping-bag"></i> Adicionar
+                </button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-club">Corinthians · Timão</div>
+              <h3 class="product-name">Camisa Oficial Corinthians</h3>
+              <div class="product-bottom">
+                <div class="product-price">
+                  <span class="price-old">R$ 329,90</span>
+                  <span class="price-new">R$ 239,90</span>
+                </div>
+                <button class="buy-btn" onclick="addToCart(2,'Camisa Corinthians',239.90)">
+                  Comprar
+                </button>
+              </div>
+              <div class="stock-bar">
+                <div class="stock-fill" style="width:25%"></div>
+              </div>
+              <span class="stock-text">⚡ Só 4 restantes</span>
+            </div>
+          </div>
+
+          <!-- Palmeiras -->
+          <div class="product-card reveal" data-id="3" data-name="Camisa Palmeiras" data-price="259.90">
+            <div class="product-badge best-seller">Mais Vendido</div>
+            <div class="product-img-wrap">
+              <div class="product-img">
+                <div class="jersey-render">
+                  <div class="jersey-body rj-palmeiras">
+                    <div class="jersey-crest">SEP</div>
+                    <div class="jersey-number">9</div>
+                  </div>
+                </div>
+              </div>
+              <div class="product-overlay">
+                <button class="overlay-btn" onclick="addToCart(3,'Camisa Palmeiras',259.90)">
+                  <i class="fas fa-shopping-bag"></i> Adicionar
+                </button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-club">Palmeiras · Verdão</div>
+              <h3 class="product-name">Camisa Oficial Palmeiras</h3>
+              <div class="product-bottom">
+                <div class="product-price">
+                  <span class="price-old">R$ 359,90</span>
+                  <span class="price-new">R$ 259,90</span>
+                </div>
+                <button class="buy-btn" onclick="addToCart(3,'Camisa Palmeiras',259.90)">
+                  Comprar
+                </button>
+              </div>
+              <div class="stock-bar">
+                <div class="stock-fill" style="width:12%"></div>
+              </div>
+              <span class="stock-text">⚡ Só 2 restantes</span>
+            </div>
+          </div>
+
+          <!-- São Paulo -->
+          <div class="product-card reveal" data-id="4" data-name="Camisa São Paulo" data-price="249.90">
+            <div class="product-badge">Últimas Unidades</div>
+            <div class="product-img-wrap">
+              <div class="product-img">
+                <div class="jersey-render">
+                  <div class="jersey-body rj-saopaulo">
+                    <div class="jersey-crest">SPFC</div>
+                    <div class="jersey-number">11</div>
+                  </div>
+                </div>
+              </div>
+              <div class="product-overlay">
+                <button class="overlay-btn" onclick="addToCart(4,'Camisa São Paulo',249.90)">
+                  <i class="fas fa-shopping-bag"></i> Adicionar
+                </button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-club">São Paulo · Tricolor</div>
+              <h3 class="product-name">Camisa Oficial São Paulo FC</h3>
+              <div class="product-bottom">
+                <div class="product-price">
+                  <span class="price-old">R$ 339,90</span>
+                  <span class="price-new">R$ 249,90</span>
+                </div>
+                <button class="buy-btn" onclick="addToCart(4,'Camisa São Paulo',249.90)">
+                  Comprar
+                </button>
+              </div>
+              <div class="stock-bar">
+                <div class="stock-fill" style="width:20%"></div>
+              </div>
+              <span class="stock-text">⚡ Só 3 restantes</span>
+            </div>
+          </div>
+
+          <!-- Santos -->
+          <div class="product-card reveal" data-id="5" data-name="Camisa Santos" data-price="229.90">
+            <div class="product-badge">Últimas Unidades</div>
+            <div class="product-img-wrap">
+              <div class="product-img">
+                <div class="jersey-render">
+                  <div class="jersey-body rj-santos">
+                    <div class="jersey-crest">SFC</div>
+                    <div class="jersey-number">10</div>
+                  </div>
+                </div>
+              </div>
+              <div class="product-overlay">
+                <button class="overlay-btn" onclick="addToCart(5,'Camisa Santos',229.90)">
+                  <i class="fas fa-shopping-bag"></i> Adicionar
+                </button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-club">Santos · Peixe</div>
+              <h3 class="product-name">Camisa Oficial Santos FC</h3>
+              <div class="product-bottom">
+                <div class="product-price">
+                  <span class="price-old">R$ 319,90</span>
+                  <span class="price-new">R$ 229,90</span>
+                </div>
+                <button class="buy-btn" onclick="addToCart(5,'Camisa Santos',229.90)">
+                  Comprar
+                </button>
+              </div>
+              <div class="stock-bar">
+                <div class="stock-fill" style="width:30%"></div>
+              </div>
+              <span class="stock-text">⚡ Só 5 restantes</span>
+            </div>
+          </div>
+
+          <!-- Vasco -->
+          <div class="product-card reveal" data-id="6" data-name="Camisa Vasco" data-price="239.90">
+            <div class="product-badge">Últimas Unidades</div>
+            <div class="product-img-wrap">
+              <div class="product-img">
+                <div class="jersey-render">
+                  <div class="jersey-body rj-vasco">
+                    <div class="jersey-crest">VDA</div>
+                    <div class="jersey-number">8</div>
+                  </div>
+                </div>
+              </div>
+              <div class="product-overlay">
+                <button class="overlay-btn" onclick="addToCart(6,'Camisa Vasco',239.90)">
+                  <i class="fas fa-shopping-bag"></i> Adicionar
+                </button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-club">Vasco · Cruz-Maltino</div>
+              <h3 class="product-name">Camisa Oficial Vasco da Gama</h3>
+              <div class="product-bottom">
+                <div class="product-price">
+                  <span class="price-old">R$ 329,90</span>
+                  <span class="price-new">R$ 239,90</span>
+                </div>
+                <button class="buy-btn" onclick="addToCart(6,'Camisa Vasco',239.90)">
+                  Comprar
+                </button>
+              </div>
+              <div class="stock-bar">
+                <div class="stock-fill" style="width:22%"></div>
+              </div>
+              <span class="stock-text">⚡ Só 4 restantes</span>
+            </div>
+          </div>
+
+          <!-- Seleção Brasileira -->
+          <div class="product-card reveal product-featured" data-id="7" data-name="Camisa Seleção Brasileira" data-price="299.90">
+            <div class="product-badge penta">🏆 PENTA · Edição Especial</div>
+            <div class="product-img-wrap">
+              <div class="product-img">
+                <div class="jersey-render">
+                  <div class="jersey-body rj-selecao">
+                    <div class="jersey-crest">CBF</div>
+                    <div class="jersey-number">10</div>
+                    <div class="jersey-stars">★★★★★</div>
+                  </div>
+                </div>
+              </div>
+              <div class="product-overlay">
+                <button class="overlay-btn" onclick="addToCart(7,'Camisa Seleção Brasileira',299.90)">
+                  <i class="fas fa-shopping-bag"></i> Adicionar
+                </button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-club">Seleção Brasileira · Pentacampeã</div>
+              <h3 class="product-name">Camisa Oficial Brasil — Penta</h3>
+              <div class="product-bottom">
+                <div class="product-price">
+                  <span class="price-old">R$ 429,90</span>
+                  <span class="price-new">R$ 299,90</span>
+                </div>
+                <button class="buy-btn btn-gold" onclick="addToCart(7,'Camisa Seleção Brasileira',299.90)">
+                  Comprar
+                </button>
+              </div>
+              <div class="stock-bar">
+                <div class="stock-fill stock-critical" style="width:8%"></div>
+              </div>
+              <span class="stock-text stock-urgent">🔥 ÚLTIMA UNIDADE!</span>
+            </div>
+          </div>
+
+        </div><!-- /products-grid -->
+      </div>
+    </section>
+
+    <!-- PENTA BANNER -->
+    <section class="penta-section">
+      <div class="penta-inner">
+        <div class="penta-left reveal">
+          <span class="penta-tag">Brasil · 1958 · 1962 · 1970 · 1994 · 2002</span>
+          <h2 class="penta-title">PENTACAMPEÃO<br /><span>MUNDIAL</span></h2>
+          <p class="penta-text">O país do futebol. O país da ginga. O país que parou o mundo cinco vezes com o belo jogo. Vista essa história.</p>
+          <a href="#colecao" class="btn-primary">Ver Coleção</a>
+        </div>
+        <div class="penta-right reveal">
+          <div class="penta-cups">
+            <div class="cup">🏆</div>
+            <div class="cup">🏆</div>
+            <div class="cup">🏆</div>
+            <div class="cup">🏆</div>
+            <div class="cup active">🏆</div>
+          </div>
+          <div class="penta-label">5 Títulos Mundiais</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="sobre" class="about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="about-card-main">
+              <div class="about-icon">⚽</div>
+              <div class="about-stat-big">2.4K+</div>
+              <div class="about-stat-label">Camisas entregues</div>
+            </div>
+            <div class="about-card-side top">
+              <i class="fas fa-shield-alt"></i>
+              <span>100% Autênticas</span>
+            </div>
+            <div class="about-card-side bottom">
+              <i class="fas fa-truck"></i>
+              <span>Entrega Rápida</span>
+            </div>
+            <div class="about-dots"></div>
+          </div>
+
+          <div class="about-content reveal">
+            <div class="section-tag">Nossa História</div>
+            <h2 class="section-title">Nascemos da<br /><em>paixão</em> pelo futebol</h2>
+            <p class="about-text">A Braza Store nasceu de uma obsessão: levar ao torcedor a experiência de vestir a camisa do seu clube com orgulho, autenticidade e estilo premium.</p>
+            <p class="about-text">Somos brasileiros. Respiramos futebol. Acreditamos que cada camisa conta uma história — de glórias, de lutas, de conquistas. Da Copa de 58 ao Penta de 2002.</p>
+            <p class="about-text">Essa coleção é especial. São as últimas peças de uma edição que não se repete. Cada camisa é uma relíquia do futebol nacional.</p>
+
+            <div class="about-features">
+              <div class="feature-item">
+                <div class="feature-icon"><i class="fas fa-certificate"></i></div>
+                <div>
+                  <strong>Camisas Autênticas</strong>
+                  <span>Material premium, bordados oficiais</span>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+                <div>
+                  <strong>Envio Imediato</strong>
+                  <span>Despacho em até 24 horas</span>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon"><i class="fas fa-undo"></i></div>
+                <div>
+                  <strong>Troca Garantida</strong>
+                  <span>30 dias para trocar sem custo</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS SECTION -->
+    <section class="reviews-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">Avaliações</div>
+          <h2 class="section-title">O que dizem os<br /><em>Torcedores</em></h2>
+          <div class="reviews-rating">
+            <span class="rating-stars">★★★★★</span>
+            <span class="rating-number">4.9</span>
+            <span class="rating-count">· 2.400+ avaliações</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Comprei a camisa do Flamengo e ficou perfeita. Qualidade incrível, parece uma camisa de jogo mesmo. Chegou super rápido. Recomendo demais!"</p>
+            <div class="review-author">
+              <div class="review-avatar">MR</div>
+              <div>
+                <strong>Marcos R.</strong>
+                <span>Rio de Janeiro, RJ · 🔴⚫ Fla</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"A camisa da Seleção é simplesmente perfeita. As 5 estrelas bordadas são um detalhe que faz chorar de orgulho. Qualidade absurda pelo preço."</p>
+            <div class="review-author">
+              <div class="review-avatar">AC</div>
+              <div>
+                <strong>Ana C.</strong>
+                <span>São Paulo, SP · 🇧🇷 Brasil</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Comprei do Corinthians para o meu pai de presente. Ele chorou de emoção. O material é de altíssima qualidade. Vale cada centavo investido."</p>
+            <div class="review-author">
+              <div class="review-avatar">JP</div>
+              <div>
+                <strong>João P.</strong>
+                <span>Campinas, SP · ⚫⚪ Timão</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Palmeiras entregou a camisa mais linda que já vi. Tecido premium, acabamento impecável. A Braza Store é referência em qualidade. Voltarei sempre!"</p>
+            <div class="review-author">
+              <div class="review-avatar">FS</div>
+              <div>
+                <strong>Fernanda S.</strong>
+                <span>Curitiba, PR · 💚 Verdão</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST SECTION -->
+    <section class="trust-section">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item reveal">
+            <div class="trust-icon"><i class="fas fa-lock"></i></div>
+            <strong>Pagamento Seguro</strong>
+            <span>SSL 256-bit, todas as bandeiras</span>
+          </div>
+          <div class="trust-item reveal">
+            <div class="trust-icon"><i class="fas fa-medal"></i></div>
+            <strong>Qualidade Garantida</strong>
+            <span>Produto 100% autêntico</span>
+          </div>
+          <div class="trust-item reveal">
+            <div class="trust-icon"><i class="fas fa-headset"></i></div>
+            <strong>Suporte 24h</strong>
+            <span>Atendimento dedicado</span>
+          </div>
+          <div class="trust-item reveal">
+            <div class="trust-icon"><i class="fas fa-box-open"></i></div>
+            <strong>Entrega Expressa</strong>
+            <span>Para todo o Brasil</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contato" class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+
+          <div class="footer-brand">
+            <div class="footer-logo">BRAZA<span>STORE</span></div>
+            <p class="footer-desc">A loja premium do futebol brasileiro. Autenticidade, paixão e qualidade em cada camisa.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+              <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <h4>Links Rápidos</h4>
+            <a href="#home">Home</a>
+            <a href="#colecao">Coleção</a>
+            <a href="#sobre">Sobre Nós</a>
+            <a href="#contato">Contato</a>
+            <a href="#">Política de Troca</a>
+          </div>
+
+          <div class="footer-links">
+            <h4>Atendimento</h4>
+            <a href="#">WhatsApp</a>
+            <a href="#">E-mail</a>
+            <a href="#">Rastreio de Pedidos</a>
+            <a href="#">FAQ</a>
+            <a href="#">Termos de Uso</a>
+          </div>
+
+          <div class="footer-newsletter">
+            <h4>Seja o Primeiro</h4>
+            <p>Receba alertas exclusivos de novas coleções e promoções.</p>
+            <div class="newsletter-form">
+              <input type="email" placeholder="Seu melhor e-mail" />
+              <button type="button"><i class="fas fa-arrow-right"></i></button>
+            </div>
+            <div class="footer-badges">
+              <span>🔒 Pagamento Seguro</span>
+              <span>🚚 Frete Grátis R$299+</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2025 Braza Store. Todos os direitos reservados.</p>
+        <p class="footer-motto">"Futebol é a língua que o Brasil fala com o mundo." 🇧🇷</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-panel">
+      <div class="cart-header">
+        <h3>Carrinho</h3>
+        <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <div class="cart-empty">
+          <i class="fas fa-shopping-bag"></i>
+          <p>Seu carrinho está vazio</p>
+          <a href="#colecao" class="btn-primary" id="cartShopLink">Ver Coleção</a>
+        </div>
+      </div>
+      <div class="cart-footer" id="cartFooter" style="display:none">
+        <div class="cart-total-row">
+          <span>Total</span>
+          <span id="cartTotal">R$ 0,00</span>
+        </div>
+        <button class="btn-primary w-full">Finalizar Compra</button>
+        <p class="cart-security"><i class="fas fa-lock"></i> Pagamento 100% seguro</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span id="toastMsg">Produto adicionado!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
